@@ -1,0 +1,9 @@
+
+node_modules/
+target/
+dist/
+.idea/
+*.pem
+*.key
+.env.local
+project.private.config.json
